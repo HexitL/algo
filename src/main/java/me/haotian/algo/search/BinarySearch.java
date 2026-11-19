@@ -1,7 +1,5 @@
 package me.haotian.algo.search;
 
-import me.haotian.algo.array.MyArrayList;
-
 /**
  * @Author: 刘昊天
  * @Version 1.0
@@ -9,13 +7,6 @@ import me.haotian.algo.array.MyArrayList;
  * @Date: 2026-07-26-13:14
  */
 public class BinarySearch {
-    public static void main(String[] args) {
-        MyArrayList<Integer> list = new MyArrayList<>();
-        list.add(-1);
-        System.out.println(list.get(2));
-        System.out.println(list);
-        System.out.println(list.size());
-    }
 
     //二分查找基础版
     public static int binarySearchBasic(int[] nums, int target) {
